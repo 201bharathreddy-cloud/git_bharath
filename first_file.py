@@ -1,1 +1,1 @@
-this is my first commit
+print("i am not getting this git hub but i will definatly going to learn")
